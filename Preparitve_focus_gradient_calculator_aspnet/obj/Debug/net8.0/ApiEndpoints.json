@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "Preparitve_focus_gradient_calculator_aspnet.Controllers.CalcController",
+    "Method": "ProcessData",
+    "RelativePath": "api/Calc/process",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "input",
+        "Type": "Preparitve_focus_gradient_calculator_aspnet.Controllers.CalcController\u002BCalcRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

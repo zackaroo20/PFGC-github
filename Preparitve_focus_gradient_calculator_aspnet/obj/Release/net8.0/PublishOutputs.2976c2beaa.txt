@@ -1,0 +1,7 @@
+C:\Users\tomje\OneDrive - John Abbott College\Preparitve_focus_gradient_calculator_aspnet\Preparitve_focus_gradient_calculator_aspnet\obj\Release\net8.0\PubTmp\Out\Preparitve_focus_gradient_calculator_aspnet.exe
+C:\Users\tomje\OneDrive - John Abbott College\Preparitve_focus_gradient_calculator_aspnet\Preparitve_focus_gradient_calculator_aspnet\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\tomje\OneDrive - John Abbott College\Preparitve_focus_gradient_calculator_aspnet\Preparitve_focus_gradient_calculator_aspnet\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\tomje\OneDrive - John Abbott College\Preparitve_focus_gradient_calculator_aspnet\Preparitve_focus_gradient_calculator_aspnet\obj\Release\net8.0\PubTmp\Out\Preparitve_focus_gradient_calculator_aspnet.dll
+C:\Users\tomje\OneDrive - John Abbott College\Preparitve_focus_gradient_calculator_aspnet\Preparitve_focus_gradient_calculator_aspnet\obj\Release\net8.0\PubTmp\Out\Preparitve_focus_gradient_calculator_aspnet.deps.json
+C:\Users\tomje\OneDrive - John Abbott College\Preparitve_focus_gradient_calculator_aspnet\Preparitve_focus_gradient_calculator_aspnet\obj\Release\net8.0\PubTmp\Out\Preparitve_focus_gradient_calculator_aspnet.runtimeconfig.json
+C:\Users\tomje\OneDrive - John Abbott College\Preparitve_focus_gradient_calculator_aspnet\Preparitve_focus_gradient_calculator_aspnet\obj\Release\net8.0\PubTmp\Out\Preparitve_focus_gradient_calculator_aspnet.pdb

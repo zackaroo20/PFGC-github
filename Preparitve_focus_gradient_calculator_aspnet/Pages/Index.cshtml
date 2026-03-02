@@ -1,0 +1,150 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+   
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient Calculator</title>
+    <style>
+        body {
+            background-color: darkslategray;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            padding: 40px;
+            line-height: 1.6;         
+            max-width: 800px;
+            margin: auto;
+            color: #ffffff;
+        }
+        
+        .content-container{
+
+
+            flex-grow: 1;
+            padding: 20px;
+        }
+
+        .wrapper {
+            display: flex;
+            flex-direction: column; /* Stacks divs vertically */
+            gap: 1000px; /* This adds 30px of space between every div */
+        }
+
+
+        h1 {
+            border-bottom: 1px solid #eaecef;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        .prompt-section {
+            margin-bottom: 25px;
+        }
+
+        .prompt-label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        label {
+            margin-right: 20px;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        input[type="radio"] {
+
+            transform: scale(2.5);
+           
+            margin-right: 20px;
+            margin-bottom: 50px;
+            
+          
+        }
+        input[type="number"] {
+            font-size: 1.2em;
+            padding: 8px;
+            width: 150px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 1px;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <h1>Preparative Focus Gradient Calculator</h1>
+
+    
+            <div class="prompt-section">
+                <!--RADIO BUTTONS-->
+                <span class="prompt-label">Walkup Instrument:</span>
+                <label><input type="radio"   value ="1" name="LCMS">LCMS 1</label>
+                <label><input type="radio"  value = "2" name="LCMS">LCMS 2</label> 
+                <label><input type="radio"  value = "3" name="LCMS">LCMS 3</label>
+                <label><input type="radio"  value = "4" name="LCMS">LCMS 4</label>
+                <label><input type="radio"  value = "5" name="LCMS">LCMS 5</label>
+                <label><input type="radio"  value="6" name="LCMS">LCMS 6</label>
+            </div>
+
+            <!--NUMBER SELECTION-->
+            <div class="prompt-section">
+                <span class="prompt-label">Retention time (min):</span>
+        <label><input type="number" step="any" name="Retention_time" id="Retention" value=""> </label>
+        
+        
+            </div>
+   
+        <p id=" output3"></p>
+        <script>
+            
+            const radios = document.querySelectorAll('input[name="LCMS"]');
+            const output = document.createElement("p");
+            
+            document.querySelector(".prompt-section").appendChild(output);
+            
+                
+            
+            radios.forEach(radio => {
+              radio.addEventListener("change", () => {
+                    var maxtime = 2.91;
+                  if (radio.value == 2 || radio.value == 6)
+                {
+                   maxtime = 4.85;
+
+                }
+                output.textContent = "LCMS " + radio.value + " has a max retention time of "+ maxtime + " minutes";
+              });
+            });
+        </script>
+
+    </body>
+</html>
+    <form method="post" id="calcform">
+
+        <button type="submit">Calculate</button>
+
+    </form>   
+    <div class="result-container">
+        <strong>Gradient Start (%):</strong>
+        <span id="output">result</span>
+        
+        
+    </div>
+
+    <div>
+        
+        <strong>Gradient End (%):</strong>
+        <span id="output2">result</span>
+    </div>
+
+

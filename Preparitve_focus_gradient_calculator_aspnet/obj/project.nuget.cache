@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "pGOpBio/gvc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tomje\\PFGC-recent\\Preparitve_focus_gradient_calculator_aspnet\\Preparitve_focus_gradient_calculator_aspnet\\Preparitve_focus_gradient_calculator_aspnet.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tomje\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.24\\microsoft.windowsdesktop.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\tomje\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.24\\microsoft.netcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\tomje\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.24\\microsoft.aspnetcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\tomje\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.24\\microsoft.netcore.app.host.win-x64.8.0.24.nupkg.sha512"
+  ],
+  "logs": []
+}

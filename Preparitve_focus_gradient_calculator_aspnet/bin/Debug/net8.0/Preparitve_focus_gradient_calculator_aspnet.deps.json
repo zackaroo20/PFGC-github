@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Preparitve_focus_gradient_calculator_aspnet/1.0.0": {
+        "runtime": {
+          "Preparitve_focus_gradient_calculator_aspnet.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Preparitve_focus_gradient_calculator_aspnet/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
